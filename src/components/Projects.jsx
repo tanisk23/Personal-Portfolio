@@ -3,84 +3,48 @@ import "./Projects.css";
 const projectsData = [
   {
     id: "analog-clock",
-    image: "/Analog Clock.jpeg",
+    image: "Analog.png",
     title: "Analog Clock",
     description: "A real-time analog clock with a sleek UI based on standard web time functions.",
     features: ["Real-time", "Responsive UI"],
-    githubUrl: " https://github.com/AlokeShaw1234/Analog-Clock",
-    demoUrl: "https://analog-clock-one-sepia.vercel.app/"
+    githubUrl: "https://github.com/tanisk23/Analog-Clock",
+    demoUrl: "https://analog-clock-sigma-brown.vercel.app"
   },
   {
     id: "calculator",
-    image: "/Calculator.jpeg",
+    image: "/Calculator.png",
     title: "Calculator",
     description: "A functional calculator app covering basic arithmetic operations with an intuitive layout.",
     features: ["Math Logic", "Clean UI"],
-    githubUrl: "https://github.com/AlokeShaw1234/Calculator",
-    demoUrl: "https://calculator-one-red-40.vercel.app/"
-  },
-  {
-    id: "stopwatch",
-    image: "/StopWatch.jpeg",
-    title: "Stopwatch",
-    description: "A highly accurate stopwatch with start, stop, and reset functionalities.",
-    features: ["Precise Timing", "JS Timers"],
-    githubUrl: "https://github.com/AlokeShaw1234/Stop-Watch",
-    demoUrl: "https://stop-watch-lyart-eight.vercel.app/"
-  },
-  {
-    id: "tic-tac-toe",
-    image: "/tictactoe.jpeg",
-    title: "Tic Tac Toe Game",
-    description: "A classic two-player Tic Tac Toe game highlighting DOM manipulation and matrix logic.",
-    features: ["Win Logic", "Interactive Grid"],
-    githubUrl: "https://github.com/AlokeShaw1234/tic-tac-toe-",
-    demoUrl: "https://tic-tac-toe-3d8d.vercel.app/"
+    githubUrl: "https://github.com/tanisk23/Calculator",
+    demoUrl: "https://calculator-6mw6.vercel.app"
   },
   {
     id: "weather",
-    image: "/Weather App.jpeg",
+    image: "Weather.jpeg",
     title: "Weather App",
     description: "A simple weather web application that provides real-time weather updates for any location.",
     features: ["Weather Updates", "Simple UI"],
-    githubUrl: "https://github.com/AlokeShaw1234/Weather-App",
-    demoUrl: "https://weather-app-theta-mauve-49.vercel.app/"
+    githubUrl: "https://github.com/tanisk23/Weather-App",
+    demoUrl: "https://weather-app-t24t.vercel.app/"
   },
   {
-    id: "bloggy",
-    image: "/Bloggy.jpeg",
-    title: "Bloggy",
-    description: "A simple full-stack blogging platform where users can create, edit, delete, and view detailed blog posts.",
-    features: ["Create Posts", "CRUD Operations"],
-    githubUrl: "https://github.com/AlokeShaw1234/Blogy",
-    demoUrl: "https://blogy-2.onrender.com/posts"
+    id: "currency",
+    image: "/Currency.png",
+    title: "Currency Converter",
+    description: "A web application that converts currencies using real-time exchange rates through an API.",
+    features: ["Currency calculation", "API"],
+    githubUrl: "https://github.com/tanisk23/Currency-Convertor",
+    demoUrl: "https://currency-convertor-nbuo.vercel.app/"
   },
   {
-    id: "student",
-    image: "/student.jpeg",
-    title: "Student Management System",
-    description: "A menu-driven C++ application for managing student records using Object-Oriented Programming principles",
-    features: ["Grade calculation", "OOPs based"],
-    githubUrl: "https://github.com/AlokeShaw1234/Student-Management-System",
-    demoUrl: "https://github.com/AlokeShaw1234/Student-Management-System"
-  },
-  {
-    id: "library",
-    image: "/library.jpeg",
-    title: "Library Management System",
-    description: "A menu-driven C++ application for managing books,members,issuing,returning,and tracking records.",
-    features: ["Book management", "OOPs based"],
-    githubUrl: "https://github.com/AlokeShaw1234/Library-Management-System",
-    demoUrl: "https://github.com/AlokeShaw1234/Library-Management-System"
-  },
-  {
-    id: "personal portfolio",
-    image: "/portfolio.jpeg",
-    title: "Personal Portfolio",
-    description: "A modern and responsive personal portfolio website build using HTML,CSS and JavaScript.",
-    features: ["Frontend","Projects", "Skills"],
-    githubUrl: "https://github.com/AlokeShaw1234/portfolio",
-    demoUrl: "https://portfolio-tawny-eta-qodzy055ws.vercel.app/"
+    id: "course",
+    image: "course.jpeg",
+    title: "Course Registration Management System",
+    description: "A menu-driven Java application for registration of students in courses, manage courses, add couses, view courses, etc.",
+    features: ["Course management", "OOPs based"],
+    githubUrl: "https://github.com/tanisk23/Course-Registration-Management-System",
+    demoUrl: "https://github.com/tanisk23/Course-Registration-Management-System"
   }
 ];
 
@@ -89,7 +53,9 @@ function Projects() {
     <section id="projects">
       <h2>My Projects</h2>
       <div className="project-container">
+
         {/* Dynamic rendering of project cards */}
+        
         {projectsData.map((project) => (
           <div key={project.id} className="card">
             <img src={project.image} alt={project.title} className="project-card-image" />

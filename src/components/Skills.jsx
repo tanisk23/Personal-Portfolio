@@ -1,11 +1,5 @@
 import "./Skills.css";
 
-// use of `.map()` creates a new array of JSX elements from a JS data array promoting clean code, reusability, and dynamic UI rendering.
-
-
-//  use of key - React uses the `key` prop to identify which items in a list have changed, been added, or removed. 
-
-
 const skillsData = [
   {
     id: "languages",
@@ -13,7 +7,7 @@ const skillsData = [
     icon: "bx bx-code-alt",
     items: [
       { name: "C", iconClass: "devicon-c-plain colored" },
-      { name: "C++", iconClass: "devicon-cplusplus-plain colored" }
+      { name: "java", iconClass: "devicon-java-plain colored" }
     ]
   },
   {
@@ -27,7 +21,6 @@ const skillsData = [
       { name: "React.js", iconClass: "devicon-react-original colored" },
       { name: "Node.js", iconClass: "devicon-nodejs-plain colored" },
       { name: "Express.js", iconClass: "devicon-express-original", style: { color: "#fff" } },
-      { name: "MongoDB", iconClass: "devicon-mongodb-plain colored" }
     ]
   },
   {
@@ -36,7 +29,6 @@ const skillsData = [
     icon: "bx bx-data",
     items: [
       { name: "SQL", iconClass: "devicon-mysql-plain colored" },
-      { name: "MongoDB", iconClass: "devicon-mongodb-plain colored" }
     ]
   },
   {
@@ -69,14 +61,18 @@ function Skills() {
     <section id="skills">
       <h2>Skills</h2>
       <div className="skills-grid">
+
         {/* Rendering category cards dynamically using .map() */}
+        
         {skillsData.map((skillGroup) => (
           <div key={skillGroup.id} className="skill-card">
             <h4>
               <i className={skillGroup.icon}></i> {skillGroup.category}
             </h4>
             <ul>
+
               {/* Nested array mapping for individual skill items */}
+
               {skillGroup.items.map((skill, index) => (
                 <li key={index}>
                   <i className={skill.iconClass} style={skill.style}></i> {skill.name}

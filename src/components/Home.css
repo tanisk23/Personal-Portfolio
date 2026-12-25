@@ -1,5 +1,5 @@
 #home {
-    background: radial-gradient(circle at center, #161b22 0%, #0d1117 100%);
+    background: radial-gradient(circle at 75% 35%, #f0e8ff 0%, #faf8ff 48%, #ffffff 100%);
     min-height: 100vh;
     display: flex;
     align-items: center;         /* Center vertically */
@@ -34,8 +34,8 @@
     aspect-ratio: 1 / 1;
     object-fit: cover;
     border-radius: 50%; 
-    box-shadow: 0 0 30px rgba(88, 166, 255, 0.2);
-    border: 5px solid var(--secondary-bg);
+    box-shadow: 0 18px 40px rgba(109, 40, 217, 0.18), 0 0 0 1px var(--border-color);
+    border: 6px solid #ffffff;
     animation: float 6s ease-in-out infinite;
 }
 
@@ -55,10 +55,11 @@
     color: var(--primary-color);
 }
 
-/* Styled dynamic role line */
+
+
 .home-content h3 {
     font-size: 1.8rem;
-    color: #8b949e;
+    color: var(--muted-text);
     text-align: left;
     margin-bottom: 20px;
     font-weight: 600;
@@ -66,14 +67,14 @@
 
 .highlight-role {
     color: var(--primary-color);
-    border-bottom: 2px solid var(--primary-color);
+    border-bottom: 2px solid var(--primary-light);
 }
 
 .home-content p {
     max-width: 600px;
     font-size: 1.1rem;
     margin-bottom: 30px;
-    color: #8b949e;
+    color: var(--muted-text);
 }
 
 .btn-group {
@@ -98,23 +99,26 @@
 
 .primary-btn {
     background-color: var(--primary-color);
-    color: #0e0c0c;
+    color: #ffffff;
+    box-shadow: 0 6px 18px rgba(109, 40, 217, 0.22);
 }
 
 .primary-btn:hover {
     background-color: var(--hover-color);
     color: #ffffff;
-    box-shadow: 0 0 15px rgba(88, 166, 255, 0.4);
+    box-shadow: 0 8px 22px rgba(91, 33, 182, 0.32);
 }
 
 .secondary-btn {
-    background-color: transparent;
-    border: 1px solid var(--primary-color);
+    background-color: #ffffff;
+    border: 1.5px solid var(--primary-color);
     color: var(--primary-color);
 }
 
 .secondary-btn:hover {
-    background-color: rgba(88, 166, 255, 0.1);
+    background-color: var(--primary-soft);
+    color: var(--hover-color);
+    border-color: var(--hover-color);
 }
 
 /* Laptops & Desktops (Max-width: 1024px) */
@@ -144,7 +148,6 @@
         padding-top: 110px;
     }
 
-    /* Stack elements vertically on mobile with avatar at top */
 
     .home-container {
         flex-direction: column-reverse;
@@ -190,7 +193,7 @@
         max-width: 200px;
     }
 
-    /* Make call-to-action buttons full width for easy mobile tap targets */
+    
     
     .btn-group {
         flex-direction: column;

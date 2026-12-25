@@ -1,9 +1,9 @@
 /* Footer Component Styles */
 .footer {
-    background-color: var(--secondary-bg);
+    background-color: #241442;
     padding: 40px 10%;
     text-align: center;
-    border-top: 1px solid var(--border-color);
+    border-top: 3px solid var(--primary-color);
     width: 100%;
 }
 
@@ -20,15 +20,16 @@
     margin: 0;
     font-size: 1.1rem;
     font-weight: 600;
+    color: #f3eeff;
     transition: color 0.3s ease;
 }
 
 .social-links a:hover {
-    color: var(--primary-color);
+    color: #c4b5fd;
 }
 
 .copyright {
-    color: #8b949e;
+    color: #d6ccf0;
     font-size: 0.9rem;
 }
 

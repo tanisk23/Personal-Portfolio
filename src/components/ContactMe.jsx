@@ -25,12 +25,15 @@ function ContactMe() {
   };
 
   const handleSubmit = (e) => {
-    e.preventDefault(); // Stop default browser refresh
+
+    e.preventDefault();                 // Stop default browser refresh
+
     console.log("Form Submitted Successfully:", formData);
     
     setIsSubmitted(true);
 
     // Reset form after submission
+
     setFormData({ name: "", email: "", subject: "", message: "" });
 
     // Hide success message after 4 seconds
@@ -45,15 +48,15 @@ function ContactMe() {
       <div className="contact-wrapper">
         <div className="contact-info">
           <h3>Let's Work Together</h3>
-          <p>Feel free to reach out for internships or job opportunities.</p>
+          <p>Feel free to reach out for job opportunities.</p>
           <div className="contact-details">
             <div className="contact-item">
               <i className='bx bx-envelope'></i>
-              <span>alokes387@gmail.com</span>
+              <span>tanishashaw169@gmail.com</span>
             </div>
             <div className="contact-item">
               <i className='bx bx-phone'></i>
-              <span>+91 6290875910</span>
+              <span>+91 72098 52061</span>
             </div>
             <div className="contact-item">
               <i className='bx bx-map'></i>

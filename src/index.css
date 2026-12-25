@@ -1,7 +1,4 @@
-/* Global CSS Reset & CSS Custom Properties (Variables) */
-/* Defining global rules in index.css (imported in main.jsx) ensures theme consistency across all React components */
 
-/* Reset and Base Styles */
 * {
     margin: 0;
     padding: 0;
@@ -9,16 +6,21 @@
 }
 
 html {
-    scroll-behavior: smooth; /* Smooth scrolling when clicking navbar anchor links */
+    scroll-behavior: smooth; 
 }
 
 :root {
-    --bg-color: #0d1117;       /* Dark background */
-    --text-color: #c9d1d9;     /* Light text */
-    --primary-color: #58a6ff;  /* Blue accent */
-    --secondary-bg: #161b22;   /* Slightly lighter dark for cards */
-    --border-color: #30363d;
-    --hover-color: #1f6feb;
+    --bg-color: #ffffff;          
+    --text-color: #3d354d;         
+    --muted-text: #625875;        
+    --heading-color: #1e1433;      
+    --primary-color: #6d28d9;    
+    --primary-light: #8b5cf6;     
+    --primary-soft: #f3eeff;   
+    --card-bg: #ffffff;            
+    --secondary-bg: #faf8ff;       
+    --border-color: #e5dcf7;       
+    --hover-color: #5b21b6;        
 }
 
 body {
@@ -26,14 +28,14 @@ body {
     background-color: var(--bg-color);
     color: var(--text-color);
     line-height: 1.6;
-    overflow-x: hidden; /* Prevents unwanted horizontal scrollbar on mobile devices */
+    overflow-x: hidden; 
     width: 100%;
 }
 
 h1, h2, h3, h4 {
-    color: #ffffff;
+    color: var(--heading-color);
     margin-bottom: 15px;
-    word-wrap: break-word; /* Wrap long headings on small mobile screens */
+    word-wrap: break-word; 
 }
 
 h2 {
@@ -49,7 +51,7 @@ h2::after {
     position: absolute;
     width: 60px;
     height: 4px;
-    background: var(--primary-color);
+    background: linear-gradient(90deg, var(--primary-color), var(--primary-light));
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
@@ -73,11 +75,18 @@ section {
     flex-direction: column;
     justify-content: center;
     width: 100%;
+    background-color: var(--bg-color);
+}
+
+section:nth-of-type(even) {
+    background-color: var(--secondary-bg);
 }
     
 /*    GLOBAL RESPONSIVE MEDIA QUERIES  */
 
 /* Tablets & Small Laptops (Max-width: 1024px) */
+
+
 @media (max-width: 1024px) {
     section {
         padding: 80px 6%;
@@ -90,10 +99,12 @@ section {
 }
 
 /* Mobile Devices & Tablets (Max-width: 768px) */
+
+
 @media (max-width: 768px) {
     section {
         padding: 70px 5%;
-        min-height: auto; /* Allow natural height on mobile so content isn't stretched or squished */
+        min-height: auto;
     }
 
     h2 {
@@ -107,7 +118,6 @@ section {
     }
 }
 
-/* Extra Small Mobile Screens (Max-width: 480px) */
 @media (max-width: 480px) {
     section {
         padding: 60px 4%;
